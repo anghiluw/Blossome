@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Blossom&eacute; | Flowers. Always.
+  </title>
+  <!-- Keep this HTML file beside the CSS file and the images folder. -->
+  <link rel="stylesheet" href="blossome-style.css">
+  
+ </head>
+ <body>
+  <header class="header">
+   <a class="brand" href="#home">
+    <span class="logo">
+     ✿
+    </span>
+    <span>
+     Blossom&eacute;
+     <small>
+      Flowers. Always.
+     </small>
+    </span>
+   </a>
+   <nav aria-label="Main navigation">
+    <a aria-current="page" href="#home">
+     Home
+    </a>
+    <a href="#shop">
+     Shop
+    </a>
+    <a href="#about">
+     About
+    </a>
+    <a href="#blog">
+     Blog
+    </a>
+    <a href="#contact">
+     Contact
+    </a>
+   </nav>
+   <div class="tools">
+    <input aria-label="Search flowers" placeholder="Search flowers..." type="search"/>
+    <button type="button">
+     Account
+    </button>
+    <button type="button" id="bagButton">Bag (<span id="bagCount">0</span>)</button>
+   </div>
+  </header>
+  <main>
+   <section class="page" id="home">
+    <section class="hero">
+     <div>
+      <span class="eyebrow">
+       Fresh blooms, brighter days
+      </span>
+      <h1>
+       Flowers for every feeling.
+      </h1>
+      <p>
+       Thoughtfully arranged flowers, made fresh and delivered with care.
+      </p>
+      <a class="btn" href="#shop">
+       Shop Now &rarr;
+      </a>
+     </div>
+     <div aria-label="Hero flower image" class="picture" role="img" style="--photo: url(images/hero.jpg)">
+      <span>
+       Hero flower image
+      </span>
+     </div>
+    </section>
+    <section class="benefits">
+     <div>
+      <strong>
+       FAST &amp; RELIABLE
+      </strong>
+      <p>
+       Delivery
+      </p>
+     </div>
+     <div>
+      <strong>
+       FRESHNESS
+      </strong>
+      <p>
+       Guaranteed
+      </p>
+     </div>
+     <div>
+      <strong>
+       THOUGHTFUL GIFTS
+      </strong>
+      <p>
+       Always
+      </p>
+     </div>
+     <div>
+      <strong>
+       ECO-FRIENDLY
+      </strong>
+      <p>
+       Packaging
+      </p>
+     </div>
+    </section>
+    <section class="section">
+     <h2>
+      Shop by Category
+     </h2>
+     <div class="grid four">
+      <a class="category" href="#shop">
+       <div aria-label="Bouquets image" class="picture" role="img" style="--photo: url(images/category-bouquets.jpg)">
+        <span>
+         Bouquets image
+        </span>
+       </div>
+       <h3>
+        Bouquets
+       </h3>
+      </a>
+      <a class="category" href="#shop">
+       <div aria-label="Arrangements image" class="picture" role="img" style="--photo: url(images/category-arrangements.jpg)">
+        <span>
+         Arrangements image
+        </span>
+       </div>
+       <h3>
+        Arrangements
+       </h3>
+      </a>
+      <a class="category" href="#shop">
+       <div aria-label="Single Stems image" class="picture" role="img" style="--photo: url(images/category-single-stems.jpg)">
+        <span>
+         Single Stems image
+        </span>
+       </div>
+       <h3>
+        Single Stems
+       </h3>
+      </a>
+      <a class="category" href="#shop">
+       <div aria-label="Special Occasions image" class="picture" role="img" style="--photo: url(images/category-special-occasions.jpg)">
+        <span>
+         Special Occasions image
+        </span>
+       </div>
+       <h3>
+        Special Occasions
+       </h3>
+      </a>
+     </div>
+    </section>
+    <section class="section">
+     <h2>
+      Our Best Sellers
+     </h2>
+     <div class="grid four">
+      <article class="product">
+       <div aria-label="Product image" class="picture" role="img" style="--photo: url(images/bestseller-sunshine-tulip.jpg)">
+        <span>
+         Product image
+        </span>
+       </div>
+       <h3>
+         Sunshine Tulip Bundle
+       </h3>
+       <p>
+         PHP 1,250
+       </p>
+       <button class="btn outline" type="button">
+        Add to Cart
+       </button>
+      </article>
+      <article class="product">
+       <div aria-label="Product image" class="picture" role="img" style="--photo: url(images/bestseller-blush-pink-arrangement.jpg)">
+        <span>
+         Product image
+        </span>
+       </div>
+       <h3>
+         Blush Pink Arrangement
+       </h3>
+       <p>
+         PHP 1,500
+       </p>
+       <button class="btn outline" type="button">
+        Add to Cart
+       </button>
+      </article>
+      <article class="product">
+       <div aria-label="Product image" class="picture" role="img" style="--photo: url(images/bestseller-grand-celebration-stand.jpg)">
+        <span>
+         Product image
+        </span>
+       </div>
+       <h3>
+         Grand Celebration Stand
+       </h3>
+       <p>
+         PHP 2,800
+       </p>
+       <button class="btn outline" type="button">
+        Add to Cart
+       </button>
+      </article>
+      <article class="product">
+       <div aria-label="Product image" class="picture" role="img" style="--photo: url(images/bestseller-mixed-seasonal-stems.jpg)">
+        <span>
+         Product image
+        </span>
+       </div>
+       <h3>
+         Mixed Seasonal Stems
+       </h3>
+       <p>
+         PHP 380
+       </p>
+       <button class="btn outline" type="button">
+        Add to Cart
+       </button>
+      </article>
+     </div>
+    </section>
+   </section>
+   <section class="page" hidden id="shop">
+    <section class="intro">
+      <span class="eyebrow">Explore our collection</span>
+      <h1>The Flower Shop</h1>
+      <p>Browse fresh bouquets, signature arrangements and thoughtful floral gifts.</p>
+    </section>
+
+    <section class="section">
+      <div class="shop-toolbar">
+        <p id="productCount" aria-live="polite">Showing 1–6 of 18 products</p>
+        <label>Sort by:
+          <select id="sortProducts" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="shop-layout">
+        <aside id="shopFilters">
+          <h3>FILTER PRODUCTS</h3>
+          <fieldset>
+            <legend>Category</legend>
+            <label><input type="checkbox" name="category" value="all" checked> All flowers</label>
+            <label><input type="checkbox" name="category" value="Bouquets"> Bouquets</label>
+            <label><input type="checkbox" name="category" value="Arrangements"> Arrangements</label>
+            <label><input type="checkbox" name="category" value="Single stems"> Single stems</label>
+            <label><input type="checkbox" name="category" value="Occasions"> Occasions</label>
+          </fieldset>
+          <fieldset>
+            <legend>Price</legend>
+            <label><input type="checkbox" name="price" value="under500"> Under PHP 500</label>
+            <label><input type="checkbox" name="price" value="500-1000"> PHP 500–1,000</label>
+            <label><input type="checkbox" name="price" value="over1000"> Over PHP 1,000</label>
+          </fieldset>
+          <fieldset>
+            <legend>Availability</legend>
+            <label><input type="checkbox" name="availability" value="In stock"> In stock</label>
+            <label><input type="checkbox" name="availability" value="Made to order"> Made to order</label>
+          </fieldset>
+          <button class="btn outline" id="clearFilters" type="button">Clear Filters</button>
+        </aside>
+
+        <div>
+          <div class="grid three" id="productGrid"></div>
+          <div class="pagination" id="pagination" aria-label="Product pages"></div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <dialog id="cartDialog" class="cart-dialog">
+    <div class="cart-heading">
+      <h2>Your Shopping Bag</h2>
+      <button type="button" id="closeCart" aria-label="Close shopping bag">×</button>
+    </div>
+    <div id="cartItems" aria-live="polite"></div>
+    <div class="cart-total"><strong>Total:</strong> <strong id="cartTotal">PHP 0</strong></div>
+    <button class="btn" id="continueShopping" type="button">Continue Shopping</button>
+  </dialog>
+   <section class="page" hidden="" id="about">
+    <section class="intro">
+     <span class="eyebrow">
+      The story behind the stems
+     </span>
+     <h1>
+      About Blossom&eacute;
+     </h1>
+     <p>
+      We believe flowers can say what words sometimes cannot. Every arrangement begins with care.
+     </p>
+    </section>
+    <section class="section split">
+     <div aria-label="Florist / studio image" class="picture" role="img" style="--photo: url(images/florist-studio.jpg)">
+      <span>
+       Florist / studio image
+      </span>
+     </div>
+     <div>
+      <h2>
+       Flowers with meaning
+      </h2>
+      <p>
+       Blossom&eacute; brings people closer through fresh flowers, thoughtful design and little moments of joy. We create arrangements for everyday gestures and life&rsquo;s biggest celebrations.
+      </p>
+      <p>
+       Our goal is to make giving flowers simple, personal and memorable&mdash;from choosing each bloom to preparing every order for delivery.
+      </p>
+     </div>
+    </section>
+    <section class="section">
+     <h2>
+      What We Value
+     </h2>
+     <div class="grid three values">
+      <div>
+       <strong>
+        FRESHNESS
+       </strong>
+       <p>
+        Carefully selected blooms
+       </p>
+      </div>
+      <div>
+       <strong>
+        CRAFT
+       </strong>
+       <p>
+        Arranged with intention
+       </p>
+      </div>
+      <div>
+       <strong>
+        KINDNESS
+       </strong>
+       <p>
+        Thoughtful customer care
+       </p>
+      </div>
+     </div>
+    </section>
+    <section class="section">
+     <h2>
+      How It Works
+     </h2>
+     <div class="grid three values">
+      <div>
+       <span class="step">
+        01
+       </span>
+       <p>
+        Choose your blooms
+       </p>
+      </div>
+      <div>
+       <span class="step">
+        02
+       </span>
+       <p>
+        We arrange with care
+       </p>
+      </div>
+      <div>
+       <span class="step">
+        03
+       </span>
+       <p>
+        Delivered with love
+       </p>
+      </div>
+     </div>
+    </section>
+   </section>
+   <section class="page" hidden="" id="blog">
+    <section class="intro">
+     <span class="eyebrow">
+      The Blossom&eacute; Journal
+     </span>
+     <h1>
+      Stories in Full Bloom
+     </h1>
+     <p>
+      Flower care tips, seasonal inspiration and thoughtful ways to celebrate.
+     </p>
+    </section>
+    <section class="section split">
+     <div aria-label="Featured article image" class="picture" role="img" style="--photo: url(images/featured-article.jpg)">
+      <span>
+       Featured article image
+      </span>
+     </div>
+     <div>
+      <span class="eyebrow">
+       Featured story &middot; Flower care
+      </span>
+      <h2>
+       How to Make Fresh Flowers Last Longer
+      </h2>
+      <p>
+       Simple everyday steps to keep your blooms looking beautiful, from trimming stems to choosing the right spot.
+      </p>
+      <button class="btn" type="button">
+       Read Article &rarr;
+      </button>
+     </div>
+    </section>
+    <section class="section">
+     <h2>
+      Latest Articles
+     </h2>
+     <div class="grid three">
+      <article class="article">
+       <div aria-label="Article image" class="picture" role="img" style="--photo: url(images/article-1.jpg)">
+        <span>
+         Article image
+        </span>
+       </div>
+       <span class="eyebrow">
+        Flower inspiration &middot; 5 min read
+       </span>
+       <h3>
+        Choosing the Perfect Bouquet
+       </h3>
+       <p>
+        A simple guide to colors, stems and occasions.
+       </p>
+      </article>
+      <article class="article">
+       <div aria-label="Article image" class="picture" role="img" style="--photo: url(images/article-2.jpg)">
+        <span>
+         Article image
+        </span>
+       </div>
+       <span class="eyebrow">
+        Flower inspiration &middot; 5 min read
+       </span>
+       <h3>
+        A Guide to Seasonal Blooms
+       </h3>
+       <p>
+        Discover flowers that shine throughout the year.
+       </p>
+      </article>
+      <article class="article">
+       <div aria-label="Article image" class="picture" role="img" style="--photo: url(images/article-3.jpg)">
+        <span>
+         Article image
+        </span>
+       </div>
+       <span class="eyebrow">
+        Flower inspiration &middot; 5 min read
+       </span>
+       <h3>
+        Thoughtful Gifts, Made Personal
+       </h3>
+       <p>
+        Small details that make every gift meaningful.
+       </p>
+      </article>
+     </div>
+    </section>
+   </section>
+   <section class="page" hidden="" id="contact">
+    <section class="intro">
+     <span class="eyebrow">
+      We would love to hear from you
+     </span>
+     <h1>
+      Contact Blossom&eacute;
+     </h1>
+     <p>
+      Questions about an order, a special arrangement or a delivery? Send us a message.
+     </p>
+    </section>
+    <section class="section contact">
+     <form>
+      <h2>
+       Send us a message
+      </h2>
+      <label for="name">
+       Name
+      </label>
+      <input id="name" name="name" placeholder="Your name" required=""/>
+      <label for="email">
+       Email address
+      </label>
+      <input id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+      <label for="subject">
+       Subject
+      </label>
+      <input id="subject" name="subject" placeholder="How can we help?" required=""/>
+      <label for="message">
+       Message
+      </label>
+      <textarea id="message" name="message" placeholder="Write your message here..." required="" rows="6"></textarea>
+      <button class="btn" type="button">
+       Send Message
+      </button>
+     </form>
+     <div class="contact-info">
+      <h2>
+       Contact information
+      </h2>
+      <h3>
+       Email
+      </h3>
+      <p>
+       hello@blossome.example
+      </p>
+      <h3>
+       Phone
+      </h3>
+      <p>
+       [Business phone number]
+      </p>
+      <h3>
+       Store hours
+      </h3>
+      <p>
+       Monday&ndash;Saturday, 9 AM&ndash;6 PM
+      </p>
+      <h3>
+       Location
+      </h3>
+      <p>
+       [Store address]
+      </p>
+      <div class="support">
+       <strong>
+        ORDER SUPPORT
+       </strong>
+       <p>
+        For help with an existing purchase, include your order number in your message.
+       </p>
+      </div>
+     </div>
+    </section>
+
+    <!-- Founders of Blossomé -->
+    <section class="section founders-section">
+     <div class="founders-heading">
+      <span class="eyebrow">The people behind the blooms</span>
+      <h2>Meet the Founders of Blossomé</h2>
+      <p>Blossomé is brought to life by a team of four founders who share a love for flowers and thoughtful details.</p>
+     </div>
+     <div class="founders-grid">
+      <article class="founder-card">
+       <div class="founder-initials" aria-hidden="true">RB</div>
+       <h3>Rhens T. Berano</h3>
+       <p>Co-Founder</p>
+      </article>
+      <article class="founder-card">
+       <div class="founder-initials" aria-hidden="true">JL</div>
+       <h3>Jeicel B. Laroga</h3>
+       <p>Co-Founder</p>
+      </article>
+      <article class="founder-card">
+       <div class="founder-initials" aria-hidden="true">RR</div>
+       <h3>Reina G. Revadavia</h3>
+       <p>Co-Founder</p>
+      </article>
+      <article class="founder-card">
+       <div class="founder-initials" aria-hidden="true">AC</div>
+       <h3>Angelo C. Sebastian</h3>
+       <p>Co-Founder</p>
+      </article>
+     </div>
+    </section>
+   </section>
+  </main>
+  <footer>
+   <div class="brand-text">
+    Blossom&eacute;
+    <small>
+     Flowers. Always.
+    </small>
+   </div>
+   <div>
+    <strong>
+     QUICK LINKS
+    </strong>
+    <nav aria-label="Footer navigation">
+     <a href="#home">
+      Home
+     </a>
+     <a href="#shop">
+      Shop
+     </a>
+     <a href="#about">
+      About
+     </a>
+     <a href="#blog">
+      Blog
+     </a>
+     <a href="#contact">
+      Contact
+     </a>
+    </nav>
+   </div>
+   <div>
+    <strong>
+     FOLLOW US
+    </strong>
+    <p>
+     Instagram &middot; Facebook &middot; Pinterest
+    </p>
+   </div>
+   <small>
+    &copy; 2026 Blossom&eacute;. All rights reserved.
+   </small>
+  </footer>
+  <script>
+function showPage() {
+  const pages = [...document.querySelectorAll('.page')];
+  const requested = location.hash.slice(1);
+  const active = pages.some(page => page.id === requested) ? requested : 'home';
+  pages.forEach(page => page.hidden = page.id !== active);
+  document.querySelectorAll('.header nav a').forEach(link => {
+    if (link.getAttribute('href') === '#' + active) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
+  document.title = active.charAt(0).toUpperCase() + active.slice(1) + ' | Blossomé';
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', showPage);
+showPage();
+
+/* Product catalogue: 18 sample products for the shop demo.
+   Replace names, prices and availability with your final product details. */
+// PRODUCT IMAGES:
+// Put each flower photo inside the images folder.
+// The image filename below must match the saved filename exactly.
+const products = [
+  { name: 'Classic Rose Bouquet', price: 450, category: 'Bouquets', availability: 'In stock', image: 'classic-rose-bouquet.jpg' },
+  { name: 'Pastel Garden Bouquet', price: 850, category: 'Bouquets', availability: 'In stock', image: 'pastel-garden-bouquet.jpg' },
+  { name: 'Sunshine Tulip Bundle', price: 1250, category: 'Bouquets', availability: 'Made to order', image: 'sunshine-tulip-bundle.jpg' },
+  { name: 'Blush Pink Arrangement', price: 1500, category: 'Arrangements', availability: 'In stock', image: 'blush-pink-arrangement.jpg' },
+  { name: 'Elegant White Centerpiece', price: 980, category: 'Arrangements', availability: 'Made to order', image: 'elegant-white-centerpiece.jpg' },
+  { name: 'Romantic Mixed Flowers', price: 1800, category: 'Occasions', availability: 'In stock', image: 'romantic-mixed-flowers.jpg' },
+  { name: 'Single Red Rose', price: 180, category: 'Single stems', availability: 'In stock', image: 'single-red-rose.jpg' },
+  { name: 'Single White Rose', price: 180, category: 'Single stems', availability: 'In stock', image: 'single-white-rose.jpg' },
+  { name: 'Pink Carnation Bundle', price: 420, category: 'Bouquets', availability: 'Made to order', image: 'pink-carnation-bundle.jpg' },
+  { name: 'Birthday Bloom Box', price: 1100, category: 'Occasions', availability: 'In stock', image: 'birthday-bloom-box.jpg' },
+  { name: 'Anniversary Roses', price: 2200, category: 'Occasions', availability: 'Made to order', image: 'anniversary-roses.jpg' },
+  { name: 'Daisy Daydream', price: 650, category: 'Bouquets', availability: 'In stock', image: 'daisy-daydream.jpg' },
+  { name: 'Mini Table Arrangement', price: 490, category: 'Arrangements', availability: 'In stock', image: 'mini-table-arrangement.jpg' },
+  { name: 'Lavender Stem', price: 150, category: 'Single stems', availability: 'In stock', image: 'lavender-stem.jpg' },
+  { name: 'Golden Sunflower Set', price: 750, category: 'Bouquets', availability: 'Made to order', image: 'golden-sunflower-set.jpg' },
+  { name: 'Grand Celebration Stand', price: 2800, category: 'Occasions', availability: 'Made to order', image: 'grand-celebration-stand.jpg' },
+  { name: 'Soft Peach Arrangement', price: 1350, category: 'Arrangements', availability: 'In stock', image: 'soft-peach-arrangement.jpg' },
+  { name: 'Mixed Seasonal Stems', price: 380, category: 'Single stems', availability: 'In stock', image: 'mixed-seasonal-stems.jpg' }
+];
+
+const productGrid = document.getElementById('productGrid');
+const productCount = document.getElementById('productCount');
+const sortSelect = document.getElementById('sortProducts');
+const pagination = document.getElementById('pagination');
+const pageSize = 6;
+let currentPage = 1;
+let filteredProducts = [...products];
+const cart = [];
+
+function selectedValues(name) {
+  return [...document.querySelectorAll('input[name="' + name + '"]:checked')].map(input => input.value);
+}
+
+function applyFilters() {
+  const categories = selectedValues('category');
+  const prices = selectedValues('price');
+  const availability = selectedValues('availability');
+
+  filteredProducts = products.filter(product => {
+    const categoryMatch = categories.includes('all') || categories.length === 0 || categories.includes(product.category);
+    const priceMatch = prices.length === 0 || prices.some(range => {
+      if (range === 'under500') return product.price < 500;
+      if (range === '500-1000') return product.price >= 500 && product.price <= 1000;
+      return product.price > 1000;
+    });
+    const availabilityMatch = availability.length === 0 || availability.includes(product.availability);
+    return categoryMatch && priceMatch && availabilityMatch;
+  });
+
+  const sort = sortSelect.value;
+  if (sort === 'low-high') filteredProducts.sort((a, b) => a.price - b.price);
+  else if (sort === 'high-low') filteredProducts.sort((a, b) => b.price - a.price);
+
+  currentPage = 1;
+  renderProducts();
+}
+
+function renderProducts() {
+  const totalPages = Math.max(1, Math.ceil(filteredProducts.length / pageSize));
+  currentPage = Math.min(currentPage, totalPages);
+  const start = (currentPage - 1) * pageSize;
+  const visible = filteredProducts.slice(start, start + pageSize);
+
+  productCount.textContent = filteredProducts.length
+    ? `Showing ${start + 1}–${start + visible.length} of ${filteredProducts.length} products`
+    : 'No products match your selected filters.';
+
+  productGrid.innerHTML = visible.map(product => `
+    <article class="product">
+      <div class="picture" role="img" aria-label="${product.name}" style="--photo: url(images/${product.image})">
+        <span>Product image</span>
+      </div>
+      <p class="product-category">${product.category}</p>
+      <h3>${product.name}</h3>
+      <p class="product-price">PHP ${product.price.toLocaleString('en-PH')}</p>
+      <span class="stock-label">${product.availability}</span>
+      <button class="btn outline add-to-cart" type="button" data-product="${product.name}">Add to Cart</button>
+    </article>
+  `).join('');
+
+  pagination.innerHTML = '';
+  if (totalPages > 1) {
+    for (let page = 1; page <= totalPages; page++) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = page;
+      if (page === currentPage) button.setAttribute('aria-current', 'page');
+      button.addEventListener('click', () => { currentPage = page; renderProducts(); });
+      pagination.appendChild(button);
+    }
+    const next = document.createElement('button');
+    next.type = 'button';
+    next.textContent = '›';
+    next.setAttribute('aria-label', 'Next page');
+    next.disabled = currentPage === totalPages;
+    next.addEventListener('click', () => { currentPage++; renderProducts(); });
+    pagination.appendChild(next);
+  }
+}
+
+document.querySelectorAll('#shopFilters input[type="checkbox"]').forEach(input => {
+  input.addEventListener('change', () => {
+    if (input.name === 'category' && input.value === 'all' && input.checked) {
+      document.querySelectorAll('input[name="category"]').forEach(other => { if (other !== input) other.checked = false; });
+    } else if (input.name === 'category' && input.value !== 'all' && input.checked) {
+      document.querySelector('input[name="category"][value="all"]').checked = false;
+    }
+    if (input.name === 'category' && !selectedValues('category').length) {
+      document.querySelector('input[name="category"][value="all"]').checked = true;
+    }
+    applyFilters();
+  });
+});
+
+sortSelect.addEventListener('change', applyFilters);
+document.getElementById('clearFilters').addEventListener('click', () => {
+  document.querySelectorAll('#shopFilters input[type="checkbox"]').forEach(input => {
+    input.checked = input.name === 'category' && input.value === 'all';
+  });
+  sortSelect.value = 'featured';
+  applyFilters();
+});
+
+function renderCart() {
+  const cartItems = document.getElementById('cartItems');
+  const bagCount = document.getElementById('bagCount');
+  const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+  bagCount.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+  document.getElementById('cartTotal').textContent = 'PHP ' + total.toLocaleString('en-PH');
+
+  if (!cart.length) {
+    cartItems.innerHTML = '<p>Your bag is empty. Add a flower arrangement to get started.</p>';
+    return;
+  }
+
+  cartItems.innerHTML = cart.map(item => `
+    <div class="cart-row">
+      <div><strong>${item.name}</strong><p>PHP ${item.price.toLocaleString('en-PH')} × ${item.quantity}</p></div>
+      <button type="button" data-remove="${item.name}" aria-label="Remove one ${item.name}">Remove</button>
+    </div>
+  `).join('');
+}
+
+productGrid.addEventListener('click', event => {
+  const button = event.target.closest('.add-to-cart');
+  if (!button) return;
+  const product = products.find(item => item.name === button.dataset.product);
+  const existing = cart.find(item => item.name === product.name);
+  if (existing) existing.quantity++;
+  else cart.push({...product, quantity: 1});
+  renderCart();
+  button.textContent = 'Added ✓';
+  setTimeout(() => { button.textContent = 'Add to Cart'; }, 900);
+});
+
+document.getElementById('bagButton').addEventListener('click', () => {
+  renderCart();
+  document.getElementById('cartDialog').showModal();
+});
+document.getElementById('closeCart').addEventListener('click', () => document.getElementById('cartDialog').close());
+document.getElementById('continueShopping').addEventListener('click', () => document.getElementById('cartDialog').close());
+document.getElementById('cartItems').addEventListener('click', event => {
+  const button = event.target.closest('[data-remove]');
+  if (!button) return;
+  const item = cart.find(product => product.name === button.dataset.remove);
+  if (item) {
+    item.quantity--;
+    if (item.quantity <= 0) cart.splice(cart.indexOf(item), 1);
+  }
+  renderCart();
+});
+
+renderProducts();
+renderCart();
+</script>
+ </body>
+</html>
